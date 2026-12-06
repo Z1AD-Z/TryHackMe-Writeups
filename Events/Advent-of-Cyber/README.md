@@ -175,6 +175,12 @@ This README is a progress record and learning summary for Days 1–3. It documen
 It is **not yet a command-by-command technical walkthrough**. Exact commands, submitted answers, tool output, screenshots, and detailed investigation steps have not been added where they were not part of the notes used to prepare this document. They should be included only after recording them during the corresponding room, so the write-up remains accurate and reproducible.
 
 ---
+## Repository Resources
+
+- [Daily Documentation Index](./DAILY-FOLDERS.md) — Overview of all challenge folders and documentation progress.
+- [Daily Write-up Template](./DAY-WRITEUP-TEMPLATE.md) — Reusable structure for technical challenge walkthroughs.
+
+---
 
 ## 8. References
 
