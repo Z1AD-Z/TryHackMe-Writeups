@@ -1,5 +1,7 @@
 # TryHackMe Advent of Cyber 2026 — Days 1–3
 
+![TryHackMe Advent of Cyber 2026](./assets/alone127.0.0.1.png)
+
 > Three completed Advent of Cyber challenges covering user account access, password security, OSINT, and phishing. This repository documents the objectives, concepts explored, and lessons learned while catching up with the event.
 
 | Field | Value |
