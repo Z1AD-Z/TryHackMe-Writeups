@@ -1,6 +1,10 @@
- <div align="center">
+<div align="center">
 
-<img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="TryHackMe" width="90" />
+# <img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="TryHackMe" width="38" /> TryHackMe-Writeups
+
+**Hands-on Cybersecurity Learning, Documented Room by Room**
+
+</div>
 
 # TryHackMe-Writeups
 
@@ -257,7 +261,32 @@ TryHackMe-Writeups/
 │
 ├── Events/
 │   └── Advent-of-Cyber/
-│
+│       ├── 2026/
+│       │   ├── README.md
+│       │   ├── DAY-04/
+│       │   ├── DAY-05/
+│       │   ├── DAY-06/
+│       │   ├── DAY-07/
+│       │   ├── DAY-08/
+│       │   ├── DAY-09/
+│       │   ├── DAY-10/
+│       │   ├── DAY-11/
+│       │   ├── DAY-12/
+│       │   ├── DAY-13/
+│       │   ├── DAY-14/
+│       │   ├── DAY-15/
+│       │   ├── DAY-16/
+│       │   ├── DAY-17/
+│       │   ├── DAY-18/
+│       │   ├── DAY-19/
+│       │   ├── DAY-20/
+│       │   ├── DAY-21/
+│       │   ├── DAY-22/
+│       │   ├── DAY-23/
+│       │   └── DAY-24/
+│       │
+│       └── 2027/
+│           └── ...
 ├── Learning-Paths/
 │
 ├── Resources/
@@ -462,21 +491,6 @@ To maintain consistency throughout the repository, the following standards shoul
 - Keep screenshots numbered and logically ordered.
 - Give scripts descriptive filenames.
 
-### Screenshot Organization
-
-When screenshots are appropriate and permitted:
-
-```text
-Room-Name/
-│
-├── README.md
-├── screenshots/
-│   ├── 01-initial-enumeration.png
-│   ├── 02-service-analysis.png
-│   └── 03-investigation-results.png
-│
-└── scripts/
-```
 
 ### Technical Accuracy
 
