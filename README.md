@@ -1,10 +1,6 @@
-<div align="center">
+ <div align="center">
 
-# <img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="TryHackMe" width="38" /> TryHackMe-Writeups
-
-**Hands-on Cybersecurity Learning, Documented Room by Room**
-
-</div>
+<img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="TryHackMe" width="90" />
 
 # TryHackMe-Writeups
 
@@ -13,6 +9,19 @@
 Rooms • Walkthroughs • CTF Practice • Network Labs • Learning Paths • Enumeration • Methodologies • Lessons Learned
 
 <sub>An independent learning repository documenting practical cybersecurity training and personal progress through TryHackMe.<br/>Not affiliated with or endorsed by TryHackMe.</sub>
+
+<br/>
+
+![TryHackMe](https://img.shields.io/badge/TryHackMe-Learning-212C42?style=flat-square&logo=tryhackme&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Learning-0A0A0A?style=flat-square)
+![CTF](https://img.shields.io/badge/CTF-Capture%20The%20Flag-1c1c1c?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-004080?style=flat-square)
+![Markdown](https://img.shields.io/badge/Documentation-Markdown-informational?style=flat-square&logo=markdown&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+</div>
 
 <br/>
 
