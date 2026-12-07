@@ -100,7 +100,7 @@ The machine can be accessed through the TryHackMe split-screen interface or thro
 | Field | Value |
 |---|---|
 | Username | `mcskidy` |
-| Password | Not published |
+| Password | `gh05t3d@ut` |
 | Connection | SSH |
 | Target IP | `MACHINE_IP` |
 | Hostname | `ECTO1-WEB` |
