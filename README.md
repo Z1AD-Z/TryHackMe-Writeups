@@ -251,20 +251,35 @@ Tools will be documented according to their actual use in individual exercises. 
 ```text
 TryHackMe-Writeups/
 │
-├── Assets/
-│
 ├── Events/
 │   └── Advent-of-Cyber/
+│       │
 │       ├── 2026/
 │       │   ├── README.md
+│       │   ├── DAILY-FOLDERS.md
+│       │   ├── DAY-WRITEUP-TEMPLATE.md
+│       │   │
+│       │   ├── assets/
+│       │   │   └── alone127.0.0.1.png
+│       │   │
 │       │   ├── DAY-04/
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
 │       │   ├── DAY-05/
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
 │       │   ├── DAY-06/
+│       │   │   └── README.md
 │       │   ├── DAY-07/
+│       │   │   └── README.md
 │       │   ├── DAY-08/
+│       │   │   └── README.md
 │       │   ├── DAY-09/
+│       │   │   └── README.md
 │       │   ├── DAY-10/
+│       │   │   └── README.md
 │       │   ├── DAY-11/
+│       │   │   └── README.md
 │       │   ├── DAY-12/
 │       │   ├── DAY-13/
 │       │   ├── DAY-14/
@@ -280,42 +295,87 @@ TryHackMe-Writeups/
 │       │   └── DAY-24/
 │       │
 │       └── 2027/
-│           └── ...
+│           └── .gitkeep
+│
 ├── Learning-Paths/
+│   ├── README.md
+│   │
+│   ├── Cyber-Security-101/
+│   │   ├── README.md
+│   │   └── Linux-Fundamentals/
+│   │       ├── PART-01/
+│   │       │   └── README.md
+│   │       └── PART-02/
+│   │           └── README.md
+│   │
+│   ├── Pre-Security/
+│   ├── Jr-Penetration-Tester/
+│   ├── SOC-Level-1/
+│   ├── SOC-Level-2/
+│   ├── Red-Teaming/
+│   └── ...
 │
 ├── Resources/
+│   ├── .gitkeep
+│   │
 │   ├── Cheatsheets/
+│   │   └── .gitkeep
+│   │
 │   ├── Enumeration/
+│   │   └── .gitkeep
+│   │
 │   ├── Methodologies/
+│   │   └── .gitkeep
+│   │
 │   └── Report-Templates/
+│       ├── .gitkeep
 │       └── Room-Writeup-Template.md
 │
 ├── Rooms/
 │   ├── Challenges/
 │   │   ├── Crypto/
+│   │   │   └── .gitkeep
 │   │   ├── CTF/
+│   │   │   └── .gitkeep
 │   │   ├── Forensics/
+│   │   │   └── .gitkeep
 │   │   ├── Misc/
+│   │   │   └── .gitkeep
 │   │   ├── Reversing/
+│   │   │   └── .gitkeep
 │   │   └── Web/
+│   │       └── .gitkeep
 │   │
 │   ├── Network-Rooms/
 │   │   ├── Active-Directory/
+│   │   │   └── .gitkeep
 │   │   ├── Networking/
+│   │   │   └── .gitkeep
 │   │   └── Windows/
+│   │       └── .gitkeep
 │   │
 │   └── Walkthroughs/
 │       ├── Active-Directory/
+│       │   └── .gitkeep
 │       ├── Cloud/
+│       │   └── .gitkeep
 │       ├── DFIR/
+│       │   └── .gitkeep
 │       ├── Linux/
+│       │   └── .gitkeep
 │       ├── Misc/
+│       │   └── .gitkeep
 │       ├── Networking/
+│       │   └── .gitkeep
 │       ├── Privilege-Escalation/
+│       │   └── .gitkeep
 │       ├── Web/
+│       │   └── .gitkeep
 │       └── Windows/
+│           └── .gitkeep
 │
 ├── Scripts/
+│   └── .gitkeep
 │
 ├── .gitignore
 ├── LICENSE
