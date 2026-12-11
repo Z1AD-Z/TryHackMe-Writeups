@@ -251,11 +251,13 @@ Tools will be documented according to their actual use in individual exercises. 
 ```text
 TryHackMe-Writeups/
 │
+├── Assets/                                  # General supporting assets (currently empty)
+│
 ├── Events/
 │   └── Advent-of-Cyber/
 │       │
 │       ├── 2026/
-│       │   ├── README.md
+│       │   ├── README.md                    # Event overview + Days 01–03 summaries
 │       │   ├── DAILY-FOLDERS.md
 │       │   ├── DAY-WRITEUP-TEMPLATE.md
 │       │   │
@@ -265,55 +267,68 @@ TryHackMe-Writeups/
 │       │   ├── DAY-04/
 │       │   │   ├── README.md
 │       │   │   └── screenshots/
+│       │   │       ├── pic1.png
+│       │   │       ├── pic2.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-05/
 │       │   │   ├── README.md
 │       │   │   └── screenshots/
+│       │   │       ├── DAY05.png
+│       │   │       ├── p1.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-06/
-│       │   │   └── README.md
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
+│       │   │       ├── pc1.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-07/
-│       │   │   └── README.md
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
+│       │   │       ├── pc1.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-08/
-│       │   │   └── README.md
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
+│       │   │       ├── p.png
+│       │   │       ├── pc2.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-09/
-│       │   │   └── README.md
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
+│       │   │       ├── pc1.png
+│       │   │       └── ...
+│       │   │
 │       │   ├── DAY-10/
-│       │   │   └── README.md
-│       │   ├── DAY-11/
-│       │   │   └── README.md
-│       │   ├── DAY-12/
-│       │   ├── DAY-13/
-│       │   ├── DAY-14/
-│       │   ├── DAY-15/
-│       │   ├── DAY-16/
-│       │   ├── DAY-17/
-│       │   ├── DAY-18/
-│       │   ├── DAY-19/
-│       │   ├── DAY-20/
-│       │   ├── DAY-21/
-│       │   ├── DAY-22/
-│       │   ├── DAY-23/
-│       │   └── DAY-24/
+│       │   │   ├── README.md
+│       │   │   └── screenshots/
+│       │   │       ├── pc1.png
+│       │   │       └── ...
+│       │   │
+│       │   └── DAY-11/
+│       │       ├── README.md
+│       │       └── screenshots/
+│       │           ├── pc1.png
+│       │           └── ...
 │       │
 │       └── 2027/
 │           └── .gitkeep
 │
 ├── Learning-Paths/
-│   ├── README.md
 │   │
-│   ├── Cyber-Security-101/
-│   │   ├── README.md
-│   │   └── Linux-Fundamentals/
-│   │       ├── PART-01/
-│   │       │   └── README.md
-│   │       └── PART-02/
-│   │           └── README.md
-│   │
-│   ├── Pre-Security/
-│   ├── Jr-Penetration-Tester/
-│   ├── SOC-Level-1/
-│   ├── SOC-Level-2/
-│   ├── Red-Teaming/
-│   └── ...
+│   └── Cyber-Security-101/
+│       ├── README.md
+│       │
+│       └── Linux-Fundamentales/
+│           ├── Linux-Fundamentals-Pt1/
+│           │   └── README.md
+│           │
+│           └── Linux-Fundamentals-Pt2/
+│               └── README.md
 │
 ├── Resources/
 │   ├── .gitkeep
@@ -332,7 +347,10 @@ TryHackMe-Writeups/
 │       └── Room-Writeup-Template.md
 │
 ├── Rooms/
+│   ├── .gitkeep
+│   │
 │   ├── Challenges/
+│   │   ├── .gitkeep
 │   │   ├── Crypto/
 │   │   │   └── .gitkeep
 │   │   ├── CTF/
@@ -347,6 +365,7 @@ TryHackMe-Writeups/
 │   │       └── .gitkeep
 │   │
 │   ├── Network-Rooms/
+│   │   ├── .gitkeep
 │   │   ├── Active-Directory/
 │   │   │   └── .gitkeep
 │   │   ├── Networking/
@@ -386,19 +405,20 @@ TryHackMe-Writeups/
 
 | Directory | Purpose |
 |---|---|
-| `Rooms/Walkthroughs/` | Guided learning exercises organized by technical domain |
+| `Events/Advent-of-Cyber/` | Annual cybersecurity event documentation |
+| `Events/Advent-of-Cyber/2026/README.md` | Event overview and combined Days 01–03 summaries |
+| `Events/Advent-of-Cyber/2026/DAY-XX/` | Individual daily documentation from Day 04 onwards |
+| `Learning-Paths/` | Structured documentation of TryHackMe learning paths |
+| `Rooms/Walkthroughs/` | Guided room exercises organized by technical domain |
 | `Rooms/Challenges/` | CTF and practical challenge documentation |
 | `Rooms/Network-Rooms/` | Network infrastructure and environment exercises |
-| `Learning-Paths/` | Notes, summaries, and progress documentation for learning paths |
-| `Events/` | Special learning events, including Advent of Cyber |
 | `Resources/Cheatsheets/` | Reusable technical reference sheets |
 | `Resources/Enumeration/` | Enumeration commands, checklists, and references |
 | `Resources/Methodologies/` | General investigation and security methodologies |
 | `Resources/Report-Templates/` | Reusable documentation templates |
-| `Scripts/` | Reusable scripts and automation utilities |
-| `Assets/` | Diagrams and original supporting visual materials |
-
-Room-specific screenshots and scripts should remain inside their respective room directories when they are added.
+| `Scripts/` | Reusable cybersecurity scripts and automation utilities |
+| `Assets/` | General supporting visual assets |
+| `Events/Advent-of-Cyber/2026/assets/` | Supporting images for Advent of Cyber documentation |
 
 ---
 
