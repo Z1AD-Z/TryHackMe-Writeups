@@ -1,6 +1,6 @@
 # Computer Fundamentals
 
-Beginner notes from my TryHackMe journey covering how computers work, different computer types, client-server communication, and virtualization.
+Beginner notes from my TryHackMe journey covering how computers work, different computer types, client-server communication, virtualization, and cloud computing.
 
 ## Rooms in This Module
 
@@ -8,4 +8,4 @@ Beginner notes from my TryHackMe journey covering how computers work, different 
 - **Computer Types** (`Computer-Types.md`) — Comparing laptops, desktops, workstations, servers, mobile/IoT devices, and embedded systems.
 - **Client-Server Basics** (`Client-Server-Basics.md`) — How clients and servers communicate using protocols, ports, DNS, and HTTP (`GET`).
 - **Virtualisation Basics** (`Virtualisation-Basics.md`) — Hypervisors, VMs, containers, and managing virtual machines in Virtualization Manager.
-- **Cloud Computing Fundamentals** — Upcoming in the module.
+- **Cloud Computing Fundamentals** (`Cloud-Computing-Fundamentals.md`) — Cloud benefits, deployment and service models, and launching EC2 instances in a cloud console.
