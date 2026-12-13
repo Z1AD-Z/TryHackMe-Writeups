@@ -594,22 +594,16 @@ Documentation may include:
 - Additional references.
 - Areas requiring further study.
 
-### Advent of Cyber
+### Advent of Cyber Documentation Convention
 
-`Events/Advent-of-Cyber/` is reserved for Advent of Cyber learning activities.
+The 2026 event follows two documentation formats:
 
-Future organization can use individual year directories:
+- **Days 01–03:** Documented together in the main `2026/README.md`, without individual folders or screenshots.
+- **Day 04 onwards:** Each challenge has a dedicated directory containing a `README.md` explaining the objectives, methodology, findings, and lessons learned, alongside a `screenshots/` directory containing supporting evidence.
 
-```text
-Events/
-└── Advent-of-Cyber/
-    ├── 2026/
-    └── 2027/
-```
+Room-specific screenshots and supporting assets remain inside their respective directories.
 
-Only eligible content should be published publicly, in accordance with the platform's current policies.
-
----
+**Note:** `.gitkeep` files preserve otherwise empty directories in Git. They can be removed once actual documentation or resources are added.
 
 ## Progress Tracking
 

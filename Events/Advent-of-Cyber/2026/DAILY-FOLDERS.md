@@ -28,8 +28,8 @@ Each individual challenge folder follows this structure:
 DAY-XX/
 ├── README.md
 └── screenshots/
-    ├── 01-step-name.png
-    ├── 02-step-name.png
+    ├── screenshot_name
+    ├── screenshot_name
     └── ...
 ```
 
