@@ -3,7 +3,7 @@
 # Day 16 — SSH Brute-Force Detection
 
 <p align="center">
-  <img src="screenshots/pic1.jpg" alt="Day 16 — Footprints in the Snow Completion Screen" width="700"/>
+  <img src="screenshot/pic1.png" alt="Day 16 — Footprints in the Snow Completion Screen" width="700"/>
 </p>
 
 ### Investigating Unauthorized Access Through Linux Authentication Logs
