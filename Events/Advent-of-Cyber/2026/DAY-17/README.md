@@ -3,7 +3,7 @@
 # Day 17 — Digital Forensics
 
 <p align="center">
-  <img src="screenshots/pic1.jpg" alt="Day 17 — Unwrap the Evidence Completion Screen" width="700"/>
+  <img src="screenshot/pic1.png" alt="Day 17 — Unwrap the Evidence Completion Screen" width="700"/>
 </p>
 
 
