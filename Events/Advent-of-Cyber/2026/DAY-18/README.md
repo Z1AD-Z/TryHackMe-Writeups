@@ -1,19 +1,21 @@
 <div align="center">
 
-## Living Off the Land (LOTL)
+# Day 18 — Living Off the Land (LOTL)
 
 <p align="center">
-  <img src="screenshots/pic1.png" alt="Day 18 — Homemade Completion Screen" width="700"/>
+  <img src="screenshots/pic1.png" alt="Day 18 — Completion Screen" width="700"/>
 </p>
 
 | Information | Details |
-|---|---|
+|:---:|:---:|
 | **Platform** | TryHackMe |
 | **Event** | Advent of Cyber 2026 |
 | **Day** | 18 |
 | **Topic** | Living Off the Land (LOTL) |
 | **Category** | Blue Team / Threat Detection |
 | **Focus** | LOLBins, PowerShell, Sysmon, and Persistence |
+
+</div>
 
 ---
 
@@ -164,15 +166,17 @@ The investigation focuses on:
 - The relationship between the task and the staged executable.
 
 **Verified Findings (`task5-logs.evtx`):**
-* **Utility used for persistence:** `schtasks.exe`[cite: 3]
-* **Sysmon Event ID observed:** `10` (Process accessed) — `PowerShell.exe` accessing `C:\Windows\System32\schtasks.exe`[cite: 3]
-* **User context:** `SYSTEM`
 
-**Key takeaway:** Legitimate automation features can become persistence mechanisms when used maliciously.
+- **Utility used for persistence:** `schtasks.exe`
+- **Sysmon Event ID observed:** `10` (Process Accessed) — `PowerShell.exe` accessing `C:\Windows\System32\schtasks.exe`.
+- **User context:** `SYSTEM`
 
 <p align="center">
   <img src="screenshots/pic4.png" alt="Task 5 — Event ID 10 showing PowerShell accessing schtasks.exe as SYSTEM" width="700"/>
 </p>
+
+**Key takeaway:** Legitimate automation features can become persistence mechanisms when used maliciously.
+
 ---
 
 ## 5. Sysmon Event ID Reference
@@ -183,11 +187,10 @@ Sysmon provides detailed information about system activity, helping security ana
 |---|---|---|
 | 1 | Process Creation | Identify launched processes and their execution context. |
 | 3 | Network Connection | Examine network communication associated with processes. |
-| 10 | Process Accessed | Detect when one process accesses another (e.g., `PowerShell.exe` interacting with `schtasks.exe`). |
+| 10 | Process Access | Detect when one process accesses another (e.g., `PowerShell.exe` interacting with `schtasks.exe`). |
 | 11 | File Create | Identify file creation activity on the system. |
 
 Correlating these events helps analysts reconstruct suspicious activity instead of investigating isolated events.
-
 
 ---
 
@@ -200,7 +203,6 @@ The investigation presents the following sequence:
 3. **LOTL Execution:** PowerShell is abused to retrieve and execute code.
 4. **Second Stage:** `certutil.exe` is abused to download an executable.
 5. **Persistence:** A Windows Scheduled Task is created via `schtasks.exe` running under the `SYSTEM` context to maintain access.
-
 
 ---
 
@@ -258,8 +260,4 @@ Attackers can abuse trusted Windows utilities to execute code, communicate exter
 
 For blue-team analysts, understanding process behavior and correlating Sysmon events are essential skills for reconstructing an attack.
 
-<div align="center">
-
 **Learn. Practice. Document.**
-
-</div>
